@@ -47,8 +47,8 @@
         "twig/intl-extra": "^3.32",
         "twig/twig": "^3.10",
         "web-auth/webauthn-lib": "^5.3",
-        "web-auth/webauthn-symfony-bundle": "^5.3",
-        "web-token/jwt-library": "^4.2"
+        "web-auth/webauthn-symfony-bundle": "^5.4",
+        "web-token/jwt-library": "^5.0"
     },
     "config": {
         "allow-plugins": {
